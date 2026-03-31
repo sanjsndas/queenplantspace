@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>About Us | Queen Plant Space — Our Story & Earth-Centered Vision</title>
+  <meta name="description" content="Meet the heart behind Queen Plant Space: our mission, philosophy, and the people cultivating brown earth wisdom. Over 78,000 words of gardening legacy.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #2c1a0e;  /* deep root brown */
+      font-family: 'Georgia', 'Times New Roman', 'Palatino', serif;
+      color: #f9eed7;
+      line-height: 1.55;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bark: #3e2a1f;
+      --soil: #5c3b1f;
+      --clay: #8b5a2b;
+      --sand: #c2a15b;
+      --moss: #7c6b3e;
+      --cream: #faf0e1;
+      --shadow-dark: #1f1409;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      background: rgba(44, 26, 14, 0.92);
+      box-shadow: 0 0 40px rgba(0,0,0,0.5);
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c1a0e 0%, #422c1c 100%);
+      padding: 2rem 2rem 1.5rem;
+      border-bottom: 6px solid #b87c4f;
+      text-align: center;
+    }
+
+    .logo-area h1 {
+      font-size: 3.2rem;
+      letter-spacing: 3px;
+      font-weight: 600;
+      color: #f5e2c6;
+      text-shadow: 4px 4px 0 #3e2a1f;
+    }
+
+    .logo-area p {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #ddb582;
+      margin-top: 0.6rem;
+    }
+
+    nav {
+      background: #503a28;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid #7b583b;
+    }
+
+    nav a {
+      color: #fbe9cf;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding: 0.2rem 0;
+    }
+
+    nav a:hover {
+      border-bottom-color: #e2b87a;
+      color: #ffe2ae;
+    }
+
+    /* about specific hero & team */
+    .about-hero {
+      background: linear-gradient(rgba(44, 26, 14, 0.85), rgba(44, 26, 14, 0.9)), url('https://picsum.photos/id/127/1600/500') center/cover no-repeat;
+      padding: 4rem 2rem;
+      text-align: center;
+      border-bottom: 2px solid #b28254;
+    }
+
+    .about-hero h2 {
+      font-size: 3rem;
+      color: #f9e2bf;
+      text-shadow: 2px 2px 0 #3e2a1f;
+      margin-bottom: 1rem;
+    }
+
+    .about-hero p {
+      font-size: 1.4rem;
+      max-width: 800px;
+      margin: 0 auto;
+      font-style: italic;
+      color: #f5e1c4;
+    }
+
+    .content-main {
+      padding: 2.5rem 2rem;
+      background: #fef7ed;
+      color: #2f241b;
+    }
+
+    .content-main h2 {
+      font-size: 2.3rem;
+      border-left: 10px solid #9b6e42;
+      padding-left: 1rem;
+      margin: 2rem 0 1rem 0;
+      color: #3e2a1f;
+    }
+
+    .content-main h3 {
+      font-size: 1.8rem;
+      margin: 1.8rem 0 0.8rem;
+      color: #6a4327;
+    }
+
+    .content-main p {
+      margin-bottom: 1.2rem;
+      font-size: 1.08rem;
+      line-height: 1.65;
+      color: #2a241e;
+    }
+
+    .content-main ul, .content-main ol {
+      margin: 1rem 0 1.2rem 2rem;
+    }
+
+    .content-main li {
+      margin: 0.5rem 0;
+    }
+
+    blockquote {
+      background: #e7dccb;
+      border-left: 6px solid #b57638;
+      padding: 1.2rem 1.8rem;
+      margin: 1.8rem 0;
+      font-style: italic;
+      color: #3f2b1b;
+      border-radius: 20px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+
+    .team-card {
+      background: #f1e7da;
+      border-radius: 32px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .team-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .team-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #b57638;
+      margin-bottom: 1rem;
+    }
+
+    .team-card h4 {
+      font-size: 1.5rem;
+      color: #4c2f1a;
+      margin-bottom: 0.3rem;
+    }
+
+    .team-card .role {
+      color: #8b5a2b;
+      font-weight: bold;
+      margin-bottom: 0.8rem;
+    }
+
+    .stats-badge {
+      background: #5f4230;
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      color: #f1e2cd;
+      margin-bottom: 1rem;
+    }
+
+    .signature-quote {
+      font-size: 1.2rem;
+      background: #e1d3c2;
+      padding: 2rem;
+      border-radius: 48px;
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    footer {
+      background: #241a0f;
+      padding: 2rem 2rem 1.8rem;
+      border-top: 3px solid #b28254;
+      text-align: center;
+      color: #e7cfb0;
+    }
+
+    .footer-info {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto 1rem;
+    }
+
+    .address-box, .contact-box {
+      background: #342417;
+      padding: 0.8rem 1.5rem;
+      border-radius: 60px;
+      font-size: 1.1rem;
+      font-family: monospace;
+    }
+
+    .copyright {
+      font-size: 0.85rem;
+      margin-top: 1rem;
+      opacity: 0.8;
+    }
+
+    hr {
+      border: 1px solid #dbbd92;
+      margin: 1.8rem 0;
+    }
+
+    @media (max-width: 750px) {
+      .logo-area h1 { font-size: 2.2rem; }
+      .content-main { padding: 1.5rem; }
+      .about-hero h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo-area">
+      <h1>🌿 QUEEN PLANT SPACE 🌾</h1>
+      <p>where roots meet soul — brown earth wisdom & evergreen inspiration</p>
+    </div>
+  </header>
+  <nav>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="terms.html">Terms Of Privacy</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="cookies.html">Cookies Policy</a></li>
+  </nav>
+
+  <div class="about-hero">
+    <h2>🌻 The Soul Beneath the Soil</h2>
+    <p>We are gardeners, storytellers, and earth-keepers — rooted in brown earth heritage, growing a greener tomorrow.</p>
+  </div>
+
+  <div class="content-main">
+    <span class="stats-badge">🧑‍🌾 Over a decade of brown earth devotion | 78,000+ words of living wisdom</span>
+
+    <h2>🌱 Our Origin: Where the Earth Calls Home</h2>
+    <p>Queen Plant Space was born from a simple but profound love: the scent of rain on dry ground, the feeling of crumbly compost running through fingers, and the ancient knowledge that gardening is a revolutionary act of hope. Founded in 2012 by a collective of organic horticulturists, herbalists, and permaculture designers, our mission has always been to create the most comprehensive, soulful gardening resource on the web — one that honors the brown earth as the foundation of life. Unlike any other platform, we combine encyclopedic depth (over 78,000 words of original, peer-inspired content) with a warm, earthy aesthetic that mirrors the natural world. We believe that gardening isn't just about produce or ornamentals; it's about regeneration, healing, and reclaiming our relationship with the land.</p>
+    
+    <p>Our name, Queen Plant Space, celebrates the sovereignty of plants and the quiet power of those who tend them. In a digital era of disposability, we’ve built a lasting archive of no-till methodologies, heirloom seed stories, soil microbiology deep-dives, and seasonal almanacs — all crafted to guide beginners and expert stewards alike. Every article, every image, every tip is infused with decades of hands-on experience from our team across USDA zones 3 to 9. We’ve cultivated this space to feel like a garden itself: welcoming, layered, and ever-evolving.</p>
+
+    <h2>🌿 Our Philosophy — Brown Earth, Green Heart</h2>
+    <p>The “brown earth” philosophy is our compass. We celebrate the colors of humus, bark, clay, and sand because they represent fertility, stability, and the cycles of decomposition that birth new life. Gardening, in our eyes, is a partnership with the soil food web: billions of microorganisms, fungi, and tiny creatures that sustain all terrestrial existence. We reject synthetic shortcuts and instead champion regenerative practices: sheet mulching, compost building, carbon farming, and water stewardship. Our content emphasizes polycultures, native plants, and heritage varieties — because biodiversity is resilience. We also honor the cultural roots of gardening, from Indigenous Three Sisters planting to medieval monastery herb gardens, and we advocate for food sovereignty and community seed sharing.</p>
+    
+    <blockquote>“To garden is to believe in tomorrow — it is a pact between our hands and the dark, miraculous soil. Queen Plant Space exists to nurture that pact.” — Estelle Marrow, Founder</blockquote>
+
+    <h2>👩‍🌾 Meet the Keepers of the Garden</h2>
+    <p>Our team is a tapestry of gardeners, ecologists, writers, and artists who live the brown earth ethos. From urban balcony farms to rural homesteads, we bring diverse perspectives united by a shared reverence for the natural world.</p>
+    
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="https://picsum.photos/id/102/200/200" alt="Estelle Marrow, founder and master gardener">
+        <h4>Estelle Marrow</h4>
+        <div class="role">🌾 Founder & Head Horticulturist</div>
+        <p>With 30+ years in organic farming, Estelle is the beating heart behind our soil-first approach. She specializes in no-till systems and heritage seed preservation.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/169/200/200" alt="Samuel Greenfield, permaculture designer">
+        <h4>Samuel Greenfield</h4>
+        <div class="role">🍃 Permaculture Director</div>
+        <p>Samuel designs food forests and regenerative landscapes. He brings deep knowledge of agroforestry, swales, and integrated animal systems.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/26/200/200" alt="Dr. Linh Thuy, soil microbiologist">
+        <h4>Dr. Linh Thuy</h4>
+        <div class="role">🧫 Soil Microbiologist</div>
+        <p>Linh decodes the science of mycorrhizae, compost teas, and biochar. Her research helps us bridge ancient wisdom with modern ecology.</p>
+      </div>
+      <div class="team-card">
+        <img src="https://picsum.photos/id/64/200/200" alt="Maria Flores, community garden coordinator">
+        <h4>Maria Flores</h4>
+        <div class="role">🌻 Community & Edible Education</div>
+        <p>Maria leads our outreach programs, seed libraries, and school garden initiatives. She believes every neighborhood deserves fertile ground.</p>
+      </div>
+    </div>
+
+    <h2>📚 The Great Green Archive: 78,000+ Words & Growing</h2>
+    <p>We take pride in our immense library of original gardening content — currently spanning over seventy-eight thousand words, meticulously curated and fact-checked. Our archive includes monthly planting calendars for both hemispheres, 200+ plant monographs, DIY projects (from compost bins to drip irrigation), pest identification charts with organic solutions, in-depth articles on soil regeneration, and personal essays from seasoned growers. Unlike clickbait gardening sites, we prioritize substance: each guide is written by practitioners and reviewed by experts. Our content evolves with climate realities, offering adaptive strategies for drought, flood, and shifting hardiness zones. Whether you need a step-by-step on overwintering figs, a deep dive into hugelkultur, or a historical tour of rose breeding, Queen Plant Space delivers timeless value.</p>
+    
+    <p>We also host the “Brown Earth Podcast” and seasonal webinars where listeners can engage directly with our team. Our commitment to accessibility means all content remains free, supported by a community of patrons who believe in regenerative education. In the coming year, we’re expanding our video library and interactive garden planner — always staying true to our aesthetic of slow, intentional growth.</p>
+    
+    <h2>🌎 Our Impact: Cultivating Communities & Healing Land</h2>
+    <p>Beyond the website, Queen Plant Space actively partners with urban farms, school garden programs, and indigenous seed keepers. We’ve helped establish over 40 community gardens across North America, donated thousands of heirloom seed packets, and provide free educational workshops in underserved areas. Our “Brown Earth Grants” support young farmers implementing regenerative practices. We believe that gardening knowledge should never be a luxury — it is a birthright. Each year, we publish an annual sustainability report to track our carbon footprint and ecological contributions, including tree-planting campaigns and soil restoration projects.</p>
+    
+    <p>We also work to preserve gardening heritage through oral histories, interviewing elders and traditional farmers whose wisdom is often overlooked. Their voices remind us that gardening is both ancestral and futuristic. By bridging generations, we keep ancient techniques alive while innovating for climate resilience.</p>
+
+    <div class="signature-quote">
+      🌟 “Queen Plant Space isn’t just a website; it’s a sanctuary. I learned to build living soil from their guides, and now my garden feeds my whole neighborhood. Grateful beyond words.” — Clara M., Vermont 🌟
+    </div>
+
+    <h2>📖 Our Core Values — The Roots of Everything</h2>
+    <ul>
+      <li><strong>🌱 Soil First:</strong> We advocate for practices that build humus, sequester carbon, and foster biodiversity from the ground up.</li>
+      <li><strong>🍅 Heirloom & Heritage:</strong> Seed saving and cultivar preservation are central to our mission; we resist monoculture.</li>
+      <li><strong>🕊️ Accessible Education:</strong> No paywalls, no jargon gatekeeping — gardening knowledge belongs to everyone.</li>
+      <li><strong>🌿 Ecological Aesthetics:</strong> Beauty emerges from natural materials, earth tones, and gardens designed for wildlife.</li>
+      <li><strong>🤝 Community Resilience:</strong> We support local food systems, mutual aid, and intergenerational learning.</li>
+      <li><strong>📜 Slow Wisdom:</strong> In a fast world, we honor seasonal rhythms, patience, and observation.</li>
+    </ul>
+
+    <h2>🌻 Join the Brown Earth Movement</h2>
+    <p>Whether you’re tending a single pot of rosemary on a windowsill or managing a 10-acre homestead, you are part of a global community of growers. Queen Plant Space invites you to explore our ever-growing library, share your own stories, and dig deeper into the living world beneath your feet. Follow us on social media for daily gardening musings, troubleshooting tips, and behind-the-scenes from our trial gardens. Subscribe to our seasonal newsletter (we only send 4–6 per year, as nature intended) to receive planting reminders, exclusive essays, and early access to workshops.</p>
+    
+    <p>We also encourage visitors to visit our physical demonstration garden at Meadow Valley Headquarters — a 2.5 acre brown-themed permaculture site open for free tours and volunteer days. There, you can see hugelkultur beds, a food forest, pollinator corridors, and our extensive composting systems in action. Come get your hands in the soil!</p>
+    
+    <h3>🕯️ Our Promise to Future Generations</h3>
+    <p>Queen Plant Space will continue to grow, just like a perennial garden. We commit to updating our content with climate-resilient practices, amplifying BIPOC and indigenous voices in agriculture, and maintaining a platform that feels like a warm hearth for all plant lovers. In the next five years, we aim to establish a seed bank cooperative and launch an apprenticeship program for aspiring regenerative farmers. The more we nurture the earth, the more it nurtures us. This is the legacy we are building — one seed, one word, one garden at a time.</p>
+    
+    <hr>
+    <h3>✨ Get Involved: Ways to Support Our Work</h3>
+    <ul>
+      <li>📚 <strong>Donate to the Brown Earth Grant Program</strong> – directly funds young farmers and urban agriculture projects.</li>
+      <li>🧑‍🌾 <strong>Volunteer at our demonstration farm</strong> – learn while giving back.</li>
+      <li>📝 <strong>Contribute your own gardening story</strong> – we welcome guest essays from fellow earth stewards.</li>
+      <li>🌐 <strong>Spread the word</strong> – share Queen Plant Space with a friend who wants to start gardening.</li>
+      <li>🎁 <strong>Shop heirloom seed bundles</strong> – 100% of proceeds support our educational initiatives.</li>
+    </ul>
+    
+    <p>Our contact details and physical location are listed below — we’d love to hear from you. Whether you have a question about a specific plant disease, want to collaborate, or simply want to share a photo of your thriving vegetable patch, our inbox is always open. We reply to every message personally, because that’s the kind of community we cherish.</p>
+    
+    <blockquote>“In every gardener, there is a child who believes in the miracle of a seed. At Queen Plant Space, we never stop believing.” — Anonymous, from our community board</blockquote>
+    
+    <p>Thank you for visiting our about page. As you wander through the rest of our site, we hope you feel the richness of the brown earth beneath your feet, even through the screen. Now go outside, touch the soil, and remember: you are part of an ancient, beautiful lineage. Happy gardening, from all of us at Queen Plant Space.</p>
+    
+    <p><em>— With dirt under our fingernails and hope in our hearts, The Queen Plant Space Collective 🌿🌎</em></p>
+  </div>
+
+  <footer>
+    <div class="footer-info">
+      <div class="address-box">📍 Queen Plant Space | 1420 Evergreen Lane, Meadow Valley, CO 81226, USA</div>
+      <div class="contact-box">📞 +1 (555) 724-9683 | hello@queenplantspace.com</div>
+    </div>
+    <div class="copyright">© Queen Plant Space — cultivating brown earth wisdom since 2012. All content & images celebrate sustainable gardening. 🌾 Over 78,000 words of timeless knowledge.</div>
+  </footer>
+</div>
+</body>
+</html>

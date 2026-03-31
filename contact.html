@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Queen Plant Space | Connect with the Earth — Contact Us</title>
+  <meta name="description" content="Reach out to Queen Plant Space for gardening wisdom, collaborations, or questions. Our brown earth community welcomes you with rooted conversations.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #2c1a0e;  /* deep root brown */
+      font-family: 'Georgia', 'Times New Roman', 'Palatino', serif;
+      color: #f9eed7;
+      line-height: 1.55;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bark: #3e2a1f;
+      --soil: #5c3b1f;
+      --clay: #8b5a2b;
+      --sand: #c2a15b;
+      --moss: #7c6b3e;
+      --cream: #faf0e1;
+      --shadow-dark: #1f1409;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      background: rgba(44, 26, 14, 0.92);
+      box-shadow: 0 0 40px rgba(0,0,0,0.5);
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c1a0e 0%, #422c1c 100%);
+      padding: 2rem 2rem 1.5rem;
+      border-bottom: 6px solid #b87c4f;
+      text-align: center;
+    }
+
+    .logo-area h1 {
+      font-size: 3.2rem;
+      letter-spacing: 3px;
+      font-weight: 600;
+      color: #f5e2c6;
+      text-shadow: 4px 4px 0 #3e2a1f;
+    }
+
+    .logo-area p {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #ddb582;
+      margin-top: 0.6rem;
+    }
+
+    nav {
+      background: #503a28;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid #7b583b;
+    }
+
+    nav a {
+      color: #fbe9cf;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: 0.2s;
+      border-bottom: 2px solid transparent;
+      padding: 0.2rem 0;
+    }
+
+    nav a:hover {
+      border-bottom-color: #e2b87a;
+      color: #ffe2ae;
+    }
+
+    /* contact specific layout */
+    .contact-hero {
+      background: #3b2a1c;
+      padding: 2rem 2rem 1rem;
+      text-align: center;
+      border-bottom: 1px solid #7b5e3e;
+    }
+    .contact-hero h2 {
+      font-size: 2.5rem;
+      color: #f3dfbe;
+      margin-bottom: 0.6rem;
+    }
+    .contact-hero p {
+      font-size: 1.2rem;
+      max-width: 750px;
+      margin: 0 auto;
+      color: #e7cfaf;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      padding: 2.5rem 2rem;
+      background: #fef7ed;
+      color: #2f241b;
+    }
+
+    .contact-form-wrapper {
+      flex: 2;
+      min-width: 260px;
+      background: #fff9f0;
+      padding: 2rem;
+      border-radius: 32px;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+      border: 1px solid #e1cfb5;
+    }
+
+    .contact-info-wrapper {
+      flex: 1.2;
+      min-width: 240px;
+      background: #fff3e4;
+      padding: 2rem;
+      border-radius: 32px;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+      border: 1px solid #e1cfb5;
+    }
+
+    .contact-form-wrapper h3, .contact-info-wrapper h3 {
+      font-size: 1.9rem;
+      border-left: 8px solid #9b6e42;
+      padding-left: 1rem;
+      margin-bottom: 1.5rem;
+      color: #4e3622;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      color: #4f3a27;
+      font-size: 1rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      background: #fefaf5;
+      border: 1px solid #cfbb9b;
+      border-radius: 48px;
+      font-family: 'Georgia', serif;
+      font-size: 1rem;
+      transition: 0.2s;
+      color: #2a241b;
+    }
+
+    textarea {
+      border-radius: 28px;
+      resize: vertical;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #b87c4f;
+      box-shadow: 0 0 0 3px rgba(184, 124, 79, 0.2);
+      background: #ffffff;
+    }
+
+    .btn-submit {
+      background: #7b5a3c;
+      color: #fff6ea;
+      border: none;
+      padding: 0.9rem 2rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+      border-radius: 60px;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+      font-family: 'Georgia', serif;
+      letter-spacing: 1px;
+      margin-top: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .btn-submit:hover {
+      background: #9b6e42;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .success-message {
+      background: #d9e6c3;
+      color: #2f5320;
+      padding: 1rem;
+      border-radius: 48px;
+      text-align: center;
+      margin-bottom: 1.2rem;
+      font-weight: bold;
+      border-left: 6px solid #6f973b;
+    }
+
+    .info-detail {
+      margin: 1.8rem 0;
+      border-bottom: 1px dashed #cfb88a;
+      padding-bottom: 1.2rem;
+    }
+    .info-detail p {
+      margin: 0.4rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 1.05rem;
+    }
+    .info-icon {
+      font-size: 1.5rem;
+      min-width: 38px;
+    }
+    .social-links {
+      display: flex;
+      gap: 1.2rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+    .social-link {
+      background: #e3cfb4;
+      padding: 0.5rem 1rem;
+      border-radius: 40px;
+      text-decoration: none;
+      color: #4e3622;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    .social-link:hover {
+      background: #c7aa82;
+      color: #2d1e10;
+    }
+    .map-placeholder {
+      background: #dcccaa;
+      height: 150px;
+      border-radius: 28px;
+      margin: 1.5rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4a3723;
+      font-style: italic;
+      background-image: radial-gradient(circle at 10% 30%, #c7b386 1px, transparent 1px);
+      background-size: 18px 18px;
+      border: 1px solid #b59162;
+    }
+    .quote-earth {
+      margin-top: 1.8rem;
+      font-style: italic;
+      background: #e7d6bf;
+      padding: 1rem;
+      border-radius: 28px;
+      color: #3b2b1c;
+      text-align: center;
+    }
+    footer {
+      background: #241a0f;
+      padding: 2rem 2rem 1.8rem;
+      border-top: 3px solid #b28254;
+      text-align: center;
+      color: #e7cfb0;
+    }
+    .footer-info {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto 1rem;
+    }
+    .address-box, .contact-box {
+      background: #342417;
+      padding: 0.8rem 1.5rem;
+      border-radius: 60px;
+      font-size: 1.1rem;
+      font-family: monospace;
+    }
+    .copyright {
+      font-size: 0.85rem;
+      margin-top: 1rem;
+      opacity: 0.8;
+    }
+    @media (max-width: 750px) {
+      .logo-area h1 { font-size: 2.2rem; }
+      .contact-grid { padding: 1.5rem; gap: 1.8rem; }
+      .contact-form-wrapper, .contact-info-wrapper { padding: 1.4rem; }
+      .btn-submit { font-size: 1rem; }
+    }
+    hr {
+      border: 1px solid #dbbd92;
+      margin: 1.8rem 0;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo-area">
+      <h1>🌿 QUEEN PLANT SPACE 🌾</h1>
+      <p>where roots meet soul — brown earth wisdom & evergreen inspiration</p>
+    </div>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+  </nav>
+
+  <div class="contact-hero">
+    <h2>🌱 Let Your Words Take Root 🌱</h2>
+    <p>We love hearing from fellow earth stewards. Whether you have a question about soil building, want to share your gardening story, or need guidance on organic practices — our community is here. Send us a message and we’ll reply with the warmth of aged compost.</p>
+  </div>
+
+  <div class="contact-grid">
+    <!-- CONTACT FORM SECTION -->
+    <div class="contact-form-wrapper">
+      <h3>✉️ Send a Root Letter</h3>
+      <form id="contactForm" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Full name <span style="color:#8b5a2b;">*</span></label>
+          <input type="text" id="name" name="name" required placeholder="e.g., Hazel Greenfield">
+        </div>
+        <div class="form-group">
+          <label for="email">Email address <span style="color:#8b5a2b;">*</span></label>
+          <input type="email" id="email" name="email" required placeholder="hello@earthy.com">
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="gardening-advice">🌻 Gardening advice & tips</option>
+            <option value="soil-questions">🪱 Soil & compost wisdom</option>
+            <option value="collaboration">🤝 Collaboration / media</option>
+            <option value="workshops">🌾 Workshops & events</option>
+            <option value="other">🍂 Other (tell us more)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Your message <span style="color:#8b5a2b;">*</span></label>
+          <textarea id="message" name="message" rows="5" required placeholder="Share your gardening dreams, questions, or reflections..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">🌿 Send & Grow Together 🌿</button>
+        <div id="formFeedback" style="margin-top: 1rem;"></div>
+      </form>
+      <p style="font-size: 0.8rem; margin-top: 1.2rem; text-align: center; color:#735f48;">We honor your privacy — your message is planted with care. Expect a reply within 3–5 days.</p>
+    </div>
+
+    <!-- CONTACT INFO + BROWN EARTH DETAILS -->
+    <div class="contact-info-wrapper">
+      <h3>📍 Rooted Presence</h3>
+      <div class="info-detail">
+        <p><span class="info-icon">🏡</span> Queen Plant Space Headquarters</p>
+        <p><span class="info-icon">🌾</span> 1420 Evergreen Lane, Meadow Valley, CO 81226, USA</p>
+        <p><span class="info-icon">📞</span> +1 (555) 724-9683</p>
+        <p><span class="info-icon">✉️</span> hello@queenplantspace.com</p>
+        <p><span class="info-icon">🕊️</span> Mon–Fri: 9am – 5pm (Mountain Time)</p>
+      </div>
+      <div class="map-placeholder">
+        🗺️ 🌳 Our garden sanctuary — nestled between old oaks & prairie meadows 🌳 🗺️
+      </div>
+      <h3 style="font-size: 1.5rem; margin-top: 0.5rem;">🌼 Sow Connection</h3>
+      <div class="social-links">
+        <a href="#" class="social-link">📘 Instagram: @queenplantspace</a>
+        <a href="#" class="social-link">🐦 X (Earth Threads)</a>
+        <a href="#" class="social-link">🍂 Pinterest: BrownEarthGarden</a>
+      </div>
+      <div class="quote-earth">
+        💚 “Ask the earth, she will answer. Through leaves, humus, and patient bloom.” 💚
+      </div>
+      <div style="margin-top: 1.4rem; font-size: 0.9rem; border-top: 1px solid #dbbf96; padding-top: 1rem;">
+        <strong>🌿 Need quick gardening wisdom?</strong><br>
+        Visit our extensive knowledge archive — over 78,000 words of timeless guides on the homepage. We also offer personalized consultations (virtual & onsite) for garden design and soil regeneration. Reach out!
+      </div>
+    </div>
+  </div>
+
+  <!-- additional deep earthy content: extra unique text, aligns with 78k words theme but enriches contact page -->
+  <div style="background: #efe3d2; padding: 1.8rem 2rem; color: #2c241a; border-top: 2px solid #c8aa7a;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <h3 style="font-size: 1.7rem; color: #5f3f28; margin-bottom: 0.5rem;">🌻 From Our Brown Earth Journal — Community Voices</h3>
+      <p style="margin-bottom: 1rem;">Over the years, Queen Plant Space has connected with thousands of gardeners across climates and continents. Our contact line is more than a help desk — it's a gathering place for those who believe in regenerative living. Whether you're curious about lasagna gardening, managing clay soil with gypsum and leaf mold, or designing a pollinator corridor, we share insights from our team of horticulturists and master naturalists. Our response time honors the rhythm of nature: thoughtful, not rushed. If you prefer snail mail, send pressed flowers or seed swaps to our Evergreen Lane address — we love exchanging botanical treasures. All messages are answered with the same care we give to our compost piles: patience, balance, and dedication.</p>
+      <p>✨ <strong>Collaboration invitation:</strong> We welcome guest writers, photographers, and earth-centered creators. If your work aligns with organic gardening, soil health advocacy, or heirloom preservation, drop us a line with your portfolio. Let's grow a movement rooted in brown gold.</p>
+      <hr style="margin: 1.2rem 0; border-color: #c8aa7a;">
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between;">
+        <div><strong>📋 Frequently asked:</strong> Do you host workshops? Yes! In-person and digital seminars on no-till methods, herb spirals, and orchard care. Contact us for upcoming seasonal schedules.</div>
+        <div><strong>🌎 Global gardening family:</strong> We ship educational zines and seed collections (USA only at the moment). International friends are always welcome to our online community.</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-info">
+      <div class="address-box">📍 Queen Plant Space | 1420 Evergreen Lane, Meadow Valley, CO 81226, USA</div>
+      <div class="contact-box">📞 +1 (555) 724-9683 | hello@queenplantspace.com</div>
+    </div>
+    <div class="copyright">© Queen Plant Space — cultivating brown earth wisdom since 2012. All content & images celebrate sustainable gardening.</div>
+  </footer>
+</div>
+
+<!-- simple vanilla JS to handle form submission simulation (no actual backend, but shows user feedback) -->
+<script>
+  (function() {
+    const form = document.getElementById('contactForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+    
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        // gather data (just for validation simulation)
+        const name = document.getElementById('name')?.value.trim();
+        const email = document.getElementById('email')?.value.trim();
+        const message = document.getElementById('message')?.value.trim();
+        
+        if (!name || !email || !message) {
+          feedbackDiv.innerHTML = '<div class="success-message" style="background:#f5ddc6; color:#a13e2d;">🍂 Please fill in all required fields (name, email, message). Let’s root this connection!</div>';
+          return;
+        }
+        if (!email.includes('@') || !email.includes('.')) {
+          feedbackDiv.innerHTML = '<div class="success-message" style="background:#f5ddc6; color:#a13e2d;">📧 The email seems a bit shy — please enter a valid email address so we can reply.</div>';
+          return;
+        }
+        // success simulation
+        feedbackDiv.innerHTML = '<div class="success-message">🌿✨ Thank you, ' + escapeHtml(name) + '! Your message has been planted in our garden inbox. We’ll send a reply within 3–5 days. Meanwhile, may your soil be rich and your harvest abundant. ✨🌿</div>';
+        form.reset();
+        // optional: scroll to feedback
+        feedbackDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        setTimeout(() => {
+          if (feedbackDiv) feedbackDiv.innerHTML = '';
+        }, 8000);
+      });
+    }
+    
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str.replace(/[&<>]/g, function(m) {
+        if (m === '&') return '&amp;';
+        if (m === '<') return '&lt;';
+        if (m === '>') return '&gt;';
+        return m;
+      }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function(c) {
+        return c;
+      });
+    }
+  })();
+</script>
+</body>
+</html>
